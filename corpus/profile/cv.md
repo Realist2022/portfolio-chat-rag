@@ -91,8 +91,8 @@ Workshop / self-employed, July 2016 – September 2021. Role: Electronics Repair
 Stack: Llama-3.2-3B, Unsloth, vLLM, FastAPI, Modal.
 
 - Fine-tuned a Llama-3.2-3B model using Unsloth (LoRA/QLoRA) and exported quantised
-  GGUF weights to Ollama and vLLM, achieving a 95.8% F1 score on technical skill
-  extraction against standardised ESCO taxonomies.
+  GGUF weights to Ollama and vLLM, for technical skill extraction against
+  standardised ESCO taxonomies.
 - Replaced per-token external API dependencies by running three structured-extraction
   agents on a single self-hosted model served via FastAPI on Modal (L4 GPU).
 - Implemented decoupled PII sanitisation boundaries using Microsoft Presidio (NER and
