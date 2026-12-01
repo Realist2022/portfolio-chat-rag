@@ -84,6 +84,17 @@ area. Where a skill comes from a project, the project is named.
   rework, multimeters and microscopes, console repairs and mods, ESP32
   microcontrollers, sensors, home automation (Home Assistant), rooftop solar, laser
   cutting and engraving.
+- Applied ML and LLM engineering (hands-on in projects, still building depth):
+  working with LLMs and foundation models (Claude and OpenAI models in the two RAG
+  assistants; Llama 3.2 3B in the Guestimator); PyTorch and Hugging Face Transformers,
+  used through the Unsloth/TRL fine-tuning of the Guestimator model; designing
+  quantitative evaluation benchmarks (the 163-question evaluation gate with an LLM
+  judge and MRR, the chatbot's retrieval eval, the Guestimator's F1 and pass/fail
+  harness); diagnosing failure modes in production AI systems (tracing the Guestimator
+  model's repetition loop to its max-token cut-off, adding the Gemini fallback, and
+  finding where long requirements and job-specific relevance made the model under-score);
+  and production software and ML engineering (shipping these models behind FastAPI
+  with CI, tests, secrets and cloud deploys).
 - Earlier trade skills: Hiab crane operation, heavy truck driving, load and lift
   planning, safety compliance.
 - Soft skills: problem solving, root-cause thinking, collaboration, adaptability,
